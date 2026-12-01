@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f5ff;
+}
+
+/* Header */
+header {
+    background: #54218c;
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+}
+
+header h1 {
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+header p {
+    margin-top: 8px;
+}
+
+/* Navigation */
+nav {
+    background: #35105f;
+    padding: 16px 5px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 7px;
+    font-size: 13px;
+}
+
+/* Welcome Section */
+.hero {
+    background: linear-gradient(
+        135deg,
+        #7135ad,
+        #b68be8
+    );
+
+    color: white;
+    text-align: center;
+    padding: 90px 15px;
+}
+
+.hero h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    background: white;
+    color: #54218c;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 25px;
+    margin-top: 25px;
+    font-weight: bold;
+}
+
+/* Content */
+.content {
+    text-align: center;
+    padding: 45px 15px;
+}
+
+.content h2 {
+    color: #54218c;
+    margin-bottom: 25px;
+}
+
+/* Cards */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+}
+
+.card {
+    background: white;
+    padding: 25px 15px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 300px;
+    box-shadow: 0 3px 12px #ddd;
+}
+
+.card h3 {
+    color: #7135ad;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #555;
+    line-height: 1.5;
+}
+
+/* Footer */
+footer {
+    background: #35105f;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    line-height: 1.8;
+}
